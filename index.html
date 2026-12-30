@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Parth Vakharia</title>
+<meta name="claude:search" content="Personal website and portfolio of Parth Vakharia, a senior full stack developer in Vancouver. Visitors browse projects, open source work and writing, expand a career timeline drawn as a git branch graph, filter it by technology, switch between light and dark, and download a resume. Also known as a developer portfolio, CV site or personal homepage.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Parth Vakharia is a senior full stack developer in Vancouver who has scaled a platform from 100 to 20,000+ daily users. See his projects, writing, career timeline and résumé.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap">
+<script>try{const m=localStorage.getItem('mode');if(m)document.documentElement.dataset.mode=m}catch{}</script>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111317);--ink:light-dark(#14131c,#f0f2f5);--soft:light-dark(#50505e,#b0b6c1);--line:light-dark(#d9d9e2,#363b46);--v:light-dark(#5b2be0,#a99bff);--t:light-dark(#00776a,#4fd3b8);--o:light-dark(#c8420c,#ff9a70);--on:light-dark(#fff,#111317);--tint:light-dark(#f1edff,#1d1b2e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root[data-mode=light]{color-scheme:light}:root[data-mode=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul{margin:0}img{display:block;max-width:100%}a{color:inherit}
+h1{font-size:clamp(42px,4.4vw,60px);line-height:1.02;letter-spacing:-.035em}
+h2{font-size:28px;line-height:1.15;letter-spacing:-.02em;margin-bottom:20px}
+h3{font-size:20px;line-height:1.3}
+:focus-visible{outline:3px solid var(--v);outline-offset:3px;border-radius:4px}
+.page{max-width:1400px;margin:auto;padding-inline:clamp(16px,5vw,80px);display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:clamp(40px,6vw,96px)}
+.side{position:sticky;top:0;align-self:start;min-height:min(100vh,860px);padding-block:64px 48px;display:flex;flex-direction:column;justify-content:space-between;gap:36px}
+.lead{font-size:25px;line-height:1.25;font-weight:600;letter-spacing:-.01em;margin:22px 0 14px;text-wrap:balance}
+.soft,.side p.soft{color:var(--soft)}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 20px;border-radius:9px;border:1px solid var(--soft);background:none;color:inherit;font:600 16px/1 "Instrument Sans",sans-serif;text-decoration:none;cursor:pointer}
+.btn.full{background:var(--v);border-color:var(--v);color:var(--on)}
+.btn:hover{text-decoration:underline;text-underline-offset:4px}
+nav{display:flex;flex-direction:column;align-items:start}
+nav a{display:flex;align-items:center;min-height:42px;text-decoration:none;color:var(--soft);font-size:18px}
+nav a:hover,nav a[aria-current]{color:var(--ink);font-weight:600}
+nav a::before{content:"";width:9px;height:9px;border-radius:9px;border:3px solid var(--line);margin-right:14px;box-sizing:content-box}
+nav a[aria-current]::before{border-color:var(--v);background:var(--v)}
+main{padding-block:64px 0}section{margin-bottom:76px;scroll-margin-top:32px}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;padding-bottom:36px;border-bottom:1px solid var(--line);margin-bottom:52px}
+.nums b{display:block;font-size:clamp(34px,4.2vw,56px);line-height:1;letter-spacing:-.04em;margin-bottom:8px}
+.nums span{font-size:16px;line-height:1.4;display:block;color:var(--soft)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 24px}
+.pic{height:clamp(190px,17vw,236px);border-radius:10px;overflow:hidden;margin-bottom:16px;border:1px solid var(--line)}
+.pic>img{width:100%;height:100%;object-fit:cover}
+.card p{color:var(--soft);margin:6px 0 8px;font-size:16px}
+.card h3 small{font-size:15px;font-weight:500;color:var(--t);margin-left:8px;white-space:nowrap}
+.card a{font-weight:600;display:inline-flex;align-items:center;min-height:44px;text-underline-offset:4px;color:var(--v)}
+.bill{background:var(--tint);padding:22px;display:flex;flex-direction:column;justify-content:center;gap:10px;font-size:16px}
+.bill div{display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding-top:9px}
+.bill div:first-child{border:0;padding:0;font-size:25px;font-weight:700;letter-spacing:-.02em}
+.tv{background:#2a2353;padding:22px 12%;display:grid}
+.tv div{background:#0c0d11;border:5px solid #000;border-radius:8px;padding:16px;display:flex;flex-direction:column;justify-content:space-between;color:#fff;font-weight:600}
+.tv ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:7px}.tv li{aspect-ratio:2/3;border-radius:4px;background:var(--c)}.tv li:first-child{outline:3px solid #fff}
+.icon{background:#0c4a50;display:grid;place-items:center}.pic.icon>img{width:120px;height:120px}
+.oss{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.oss a{display:block;border:1px solid var(--line);border-radius:10px;padding:22px;text-decoration:none}
+.oss a:hover{border-color:var(--v)}.oss span{color:var(--t);font-size:15px;font-weight:500}.oss h3{margin:4px 0 8px;overflow-wrap:anywhere}.oss p{color:var(--soft);font-size:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
+.chips button{min-height:44px;padding:0 15px;border-radius:22px;border:1px solid var(--line);background:none;color:inherit;font:500 16px/1 "Instrument Sans",sans-serif;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#log{position:relative;padding-left:92px}#log svg{position:absolute;left:0;top:0;width:84px;height:100%;overflow:visible}
+details{border-bottom:1px solid var(--line);transition:opacity .2s}details.dim{opacity:.32}
+summary{list-style:none;cursor:pointer;min-height:86px;display:grid;grid-template-columns:minmax(0,1fr) auto 14px;gap:4px 16px;align-items:center;padding-block:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";width:9px;height:9px;border-right:2px solid var(--soft);border-bottom:2px solid var(--soft);transform:rotate(45deg) translate(-3px,-3px)}
+details[open] summary::after{transform:rotate(225deg) translate(-3px,-3px)}
+summary:hover h3{text-decoration:underline;text-underline-offset:4px}
+summary p{color:var(--soft);font-size:16px;line-height:1.4}summary time{color:var(--k);font-size:16px;font-weight:500;white-space:nowrap}
+details ul{padding:0 0 4px 1.1em;max-width:66ch}details li{margin-bottom:8px}details li::marker{color:var(--k)}
+.stk{color:var(--soft);font-size:16px;padding-bottom:22px}
+.skills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 24px}.skills p{color:var(--soft)}
+#contact{background:var(--tint);border-radius:14px;padding:clamp(26px,4vw,48px)}#contact p{margin:0 0 22px;max-width:46ch}
+#msg{min-height:1.6em;margin-top:10px}
+#mode{position:absolute;z-index:5;right:max(16px,env(safe-area-inset-right));top:14px;background:var(--bg);min-height:44px;padding:0 15px;border-color:var(--line);gap:9px}
+#mode svg{width:18px;height:18px}
+@media(max-width:940px){#mode{position:absolute}.page{grid-template-columns:minmax(0,1fr);gap:0}.side{position:static;min-height:0;padding-block:84px 0}nav{flex-flow:row wrap;gap:0 20px}nav a::before{display:none}main{padding-top:48px}}
+@media(max-width:560px){.grid,.oss,.skills{grid-template-columns:minmax(0,1fr)}.nums{grid-template-columns:minmax(0,1fr);gap:18px}.nums div{display:grid;grid-template-columns:136px minmax(0,1fr);gap:14px;align-items:center}.nums b{margin:0;font-size:32px}#log{padding-left:50px}summary{grid-template-columns:minmax(0,1fr) 14px}summary time{grid-row:2}summary::after{grid-row:1;grid-column:2}section{margin-bottom:60px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<button class="btn" id="mode" type="button"></button>
+<div class="page">
+<header class="side"><div><h1>Parth Vakharia</h1>
+<p class="lead">I build systems that hold up when everyone shows up.</p>
+<p class="soft" style="margin-bottom:28px">Senior full stack developer at Lexful.ai, based in Vancouver. For ten years I’ve built software from the first pixel to the production server, across AI, ports, groceries and games.</p>
+<div class="row"><a class="btn full" href="resume.pdf" download="Parth-Vakharia-Resume.pdf" data-cv>Download résumé</a><a class="btn" href="#contact">Get in touch</a></div></div>
+<nav aria-label="Main"><a href="#projects">Projects</a><a href="#writing">Open source</a><a href="#timeline">Timeline</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav></header>
+
+<main>
+<div class="nums"><div><b>20,000+</b><span>daily users on Modd.io, scaled up from 100</span></div><div><b>3,000+</b><span>grocery orders a day supported at FoodX</span></div><div><b>10 years</b><span>of shipping software to production</span></div></div>
+
+<section id="projects"><h2>Products I’ve built from the ground up</h2><div class="grid">
+<article class="card"><div class="pic bill" role="img" aria-label="Example: 1,200 rupees off a bill splits into 1,016.95 off the price and 183.05 off the tax"><div><span>₹1,200 off</span></div><div><span>Off the price</span><span>₹1,016.95</span></div><div><span>Off the 18% GST</span><span>₹183.05</span></div></div><h3>Chopda<small>Live</small></h3><p>A complete accounting and inventory platform for Indian businesses, with double-entry books and GST returns, exact to the paisa. The database itself keeps each company’s data apart.</p><a href="https://chopda.parthlabs.in">Open Chopda</a></article>
+<article class="card"><div class="pic"><img src="img/card-table.jpg" alt="A live game of Kachuful against three bots"></div><h3>Card Table<small>Live</small></h3><p>Real-time multiplayer Indian card games with voice chat. The server deals and referees every move, and never sends your browser another player’s hand.</p><a href="https://cardgames.parthlabs.in">Play a game</a></article>
+<article class="card"><div class="pic tv" role="img" aria-label="Illustration of a TV home screen"><div>Continue watching<ul><li style="--c:#a99bff"></li><li style="--c:#4fd3b8"></li><li style="--c:#ff9a70"></li><li style="--c:#6d5bd0"></li><li style="--c:#2c8576"></li></ul></div></div><h3>IPTV player<small>In development</small></h3><p>A native Android player for phone and TV, engineered for enormous playlists and backed by 225 unit tests. You bring your own subscription.</p></article>
+<article class="card"><div class="pic icon"><img src="img/devtools.png" alt="DevTools Hub app icon"></div><h3>DevTools Hub<small>Open source</small></h3><p>The everyday developer toolkit in one free Mac menu bar app, from JWTs and regex to window management. Built with Brijesh Bhakta.</p><a href="https://github.com/brijeshbhakta30/DevToolsHub">View the code</a></article>
+<article class="card"><div class="pic"><img src="img/urbs.jpg" alt="Urbs, an isometric town with a river, roads and houses"></div><h3>Urbs<small>Playable prototype</small></h3><p>A living city in a browser tab. Roads bring people, people pay taxes, and taxes build the next street. No server required.</p><a href="https://htrap007.github.io/urbs-citybuilder/">Build a city</a></article>
+<article class="card"><div class="pic"><img src="img/garage.jpg" alt="Adinath Auto Garage home page"></div><h3>Adinath Auto Garage<small>Live</small></h3><p>A polished, search-ready site for a car workshop in Surat, built to turn a Google search into a WhatsApp booking.</p><a href="https://adinathautogarage.in">Visit the site</a></article>
+</div></section>
+
+<section id="writing"><h2>Open source and writing</h2><div class="oss">
+<a href="https://github.com/parthvakharia/express-ts-zod-openapi"><span>npm package</span><h3>express-ts-zod-openapi</h3><p>One schema, zero drift. Describe an Express route once and get validation, TypeScript types and API docs that always agree.</p></a>
+<a href="https://medium.com/@pvakharia007/zero-config-openapi-swagger-with-express-typescript-and-zod-5e861a7f4f16"><span>Article on Medium, January 2026</span><h3>Zero-Config OpenAPI (Swagger) with Express, TypeScript, and Zod</h3><p>Why an API contract should live in one place, shown on a realistic server from start to finish.</p></a></div></section>
+
+<section id="timeline"><h2>Ten years, commit by commit</h2><div class="chips" id="chips" role="group" aria-label="Highlight jobs by technology"></div><div id="log"><svg aria-hidden="true"></svg></div></section>
+
+<section id="skills"><h2>What I bring to a team</h2><div class="skills">
+<div><h3>Interfaces people enjoy</h3><p>React, Next.js, TypeScript, React Native, Angular, SAP UI5, Tailwind CSS</p></div>
+<div><h3>Backends that stay up</h3><p>Node.js, Fastify, C#, .NET, GraphQL, REST, WebRTC, job queues</p></div>
+<div><h3>Data and cloud</h3><p>PostgreSQL, MongoDB, DynamoDB, HANA Cloud, AWS, Azure, Terraform</p></div>
+<div><h3>Confidence to release</h3><p>Jest, Cypress, NUnit, Jasmine, memory profiling, logging and alerts</p></div></div></section>
+
+<section id="contact"><h2>Have something ambitious to build?</h2><p>I’d like to hear about it. Write to <a href="mailto:pvakharia007@gmail.com">pvakharia007@gmail.com</a>.</p><div class="row"><button class="btn full" id="copy" type="button">Copy email address</button><a class="btn" href="https://www.linkedin.com/in/parth-vakharia-421ab8125/">LinkedIn</a><a class="btn" href="https://github.com/parthvakharia">GitHub</a><a class="btn" href="https://medium.com/@pvakharia007">Medium</a></div><div id="msg" role="status"></div></section>
+</main></div>
+
+<script>{
+const $=q=>document.querySelector(q),$$=q=>[...document.querySelectorAll(q)],root=document.documentElement;
+// light / dark
+const sys=matchMedia('(prefers-color-scheme: dark)'),dark=()=>(root.dataset.mode||root.dataset.theme||(sys.matches?'dark':'light'))==='dark';
+const label=()=>{const d=dark();$('#mode').innerHTML=(d?'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.4 1.4M17.6 17.6 19 19M19 5l-1.4 1.4M6.4 17.6 5 19"/></svg>Light':'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>Dark');$('#mode').setAttribute('aria-label',`Switch to ${d?'light':'dark'} mode`)};
+$('#mode').onclick=()=>{const m=dark()?'light':'dark';root.dataset.mode=m;try{localStorage.setItem('mode',m)}catch{}label()};
+sys.addEventListener('change',label);const themeWatch=new MutationObserver(label);themeWatch.observe(root,{attributes:true,attributeFilter:['data-theme']});label();
+
+// timeline: lane 0 is the main branch, lane 1 a side branch
+const jobs=[
+{co:'Lexful.ai',role:'Senior full stack developer (AI)',when:'June 2026 to now',c:'v',l:0,d:['Build full stack features for an AI product in React, TypeScript and Node.js.','Built the platform’s bulk data export system from scratch.','Work across permissions, cloud infrastructure on AWS and platform reliability.'],t:['React','TypeScript','Node.js','AWS']},
+{co:'Independent products',role:'Chopda, Card Table, IPTV player, open source',when:'2026',c:'t',l:1,d:['Designed, built and deployed Chopda and Card Table, both live on parthlabs.in.','Published express-ts-zod-openapi on npm, and wrote about the idea behind it.','Took on native Android with an IPTV player for phone and TV.'],t:['React','TypeScript','Node.js','Fastify','PostgreSQL','WebRTC','Kotlin','Docker']},
+{co:'SAP',role:'Senior full stack developer',when:'June 2025 to May 2026',c:'v',l:0,d:['Built a data preview for SAP Analytics Cloud that catches bad datasets before they are processed.','Tracked down out-of-memory failures in a data processing microservice, then tuned its performance.','Raised test coverage, modernized the Jasmine suite and built reusable UI components used across projects.'],t:['React','Node.js','SAP UI5','HANA Cloud','JavaScript']},
+{co:'Interface 48',role:'Full stack developer',when:'April 2024 to June 2025',c:'v',l:0,d:['Developed the operations platform that tracks daily vessels and trains at the Port of Vancouver.','Modernized legacy React and C# codebases, making them faster and easier to maintain.','Built multi-tenant, search-friendly features in Next.js, working directly with clients.','Protected releases with Jest unit tests and Cypress end-to-end tests.'],t:['React','Next.js','TypeScript','Node.js','C#','SQL']},
+{co:'FoodX, Spud.ca',role:'Full stack developer',when:'October 2020 to April 2024',c:'v',l:0,d:['Engineered an online grocery system that supports 3,000+ orders a day, from warehouse intake to shipment.','Delivered real-time tracking of stock, expiry dates and movement, with automated freshness checks.','Introduced a headless CMS, Builder.io, that put dashboards and flyers in the hands of non-technical teams.'],t:['React','React Native','Next.js','TypeScript','Node.js','C#','.NET','Azure','PostgreSQL','Cosmos DB']},
+{co:'Arborvita',role:'Full stack developer, contract',when:'September 2019 to October 2020',c:'o',l:1,d:['Led Cupid.io, a WebRTC video conferencing app, from end to end.','Built Collectorchassis.com, an online car auction platform with real-time features and Stripe payments.','Brought DoorDash delivery to Wawa’s React Native app.'],t:['React','React Native','Next.js','TypeScript','Node.js','GraphQL','WebRTC','MongoDB','PostgreSQL','AWS']},
+{co:'Modd.io',role:'Full stack developer, contract at Mod Studio',when:'August 2017 to October 2020',c:'v',l:0,d:['Helped scale a multiplayer game engine from 100 to 20,000+ daily users, peaking near 1,000 at once.','Cut latency through load balancing and performance tuning in both the frontend and the game engine.','Reviewed code, solved the hard bugs, and built features for creators who publish their own multiplayer games.'],t:['React','Angular','TypeScript','Node.js','MongoDB','PixiJS','Isogenic Engine']},
+{co:'ScriptsHub Technologies',role:'Full stack developer',when:'May 2016 to August 2017',c:'v',l:0,d:['Developed KTime, a React Native app for clocking in and out of work, with geofencing.','Contributed to TurfBoss, an inventory management product.','Ran the Git workflow, from branching strategy to code review.'],t:['React','React Native','Node.js','C#','SQL','JavaScript']},
+{co:'First commit',role:'Computer science degree and internship at Ezee Technosys',when:'2016',c:'v',l:0,d:['Interned in Surat, Gujarat from January to May 2016.','Earned a bachelor’s degree in computer science from Chotubhai Gopalbhai Institute of Technology in June 2016.'],t:[]}];
+$('#log').insertAdjacentHTML('beforeend',jobs.map((j,i)=>`<details style="--k:var(--${j.c})"${i?'':' open'}><summary><div><h3>${j.co}</h3><p>${j.role}</p></div><time>${j.when}</time></summary><ul>${j.d.map(x=>`<li>${x}</li>`).join('')}</ul><p class="stk">${j.t.join(', ')}</p></details>`).join(''));
+const rows=$$('#log details');
+const draw=()=>{const log=$('#log'),top=log.getBoundingClientRect().top,small=log.clientWidth<520,X=small?[10,32]:[20,62];
+const y=rows.map(r=>{const b=r.firstElementChild.getBoundingClientRect();return b.top-top+b.height/2}),n=y.length-1,[a,b]=X;
+const up=k=>`M${a} ${y[k]-9}C${a} ${y[k]-34} ${b} ${y[k]-28} ${b} ${y[k]-58}`;
+$('#log svg').innerHTML=`<g fill="none" stroke-width="4"><path stroke="var(--v)" d="M${a} ${y[0]}V${y[n]}"/><path stroke="var(--t)" d="${up(2)}V0"/><path stroke="var(--o)" d="${up(6)}V${y[4]+58}C${b} ${y[4]+28} ${a} ${y[4]+34} ${a} ${y[4]+9}"/></g>`+jobs.map((j,i)=>`<circle cx="${X[j.l]}" cy="${y[i]}" r="${i?8:11}" stroke-width="4" stroke="var(--${j.c})" fill="${i?'var(--bg)':'var(--v)'}"/>`).join('')};
+const sizeWatch=new ResizeObserver(draw);sizeWatch.observe($('#log'));draw();
+let on='';
+const paint=()=>{$$('#chips button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===on));rows.forEach((r,i)=>r.classList.toggle('dim',!!on&&!jobs[i].t.includes(on)))};
+$('#chips').innerHTML=['','React','Node.js','TypeScript','C#','Next.js','React Native','AWS','WebRTC'].map(k=>`<button type="button" data-k="${k}">${k||'All'}</button>`).join('')+'<button type="button" id="all">Open every job</button>';
+$('#chips').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.id==='all'){const o=rows.some(r=>!r.open);rows.forEach(r=>r.open=o);return}on=b.dataset.k;paint()};
+const allLabel=()=>$('#all').textContent=rows.some(r=>!r.open)?'Open every job':'Close every job';
+rows.forEach(r=>r.addEventListener('toggle',allLabel));$$('#chips button').forEach(b=>b.dataset.k===undefined||b.setAttribute('aria-pressed','false'));paint();$('#all').removeAttribute('aria-pressed');
+
+// mark the section being read
+const links=$$('nav a'),mark=()=>{let c=links[0];for(const l of links)if($(l.hash).getBoundingClientRect().top<innerHeight*.4)c=l;links.forEach(l=>l===c?l.setAttribute('aria-current','true'):l.removeAttribute('aria-current'))};
+addEventListener('scroll',mark,{passive:true});mark();
+
+const say=t=>$('#msg').textContent=t;
+$('#copy').onclick=async()=>{try{await navigator.clipboard.writeText('pvakharia007@gmail.com');say('Email address copied.')}catch{say('Couldn’t copy. Select the address above instead.')}};
+// On claude.ai a page can't start a download itself, so ask the viewer to save. Anywhere else the link just works.
+if(window.claude?.use)$('[data-cv]').onclick=async e=>{e.preventDefault();const a=e.currentTarget,was=a.textContent;try{const d=await claude.use('downloads');if(!d)throw 0;const r=await fetch('resume.pdf');if(!r.ok)throw 0;await d.save({filename:'Parth-Vakharia-Resume.pdf',data:await r.blob()})}catch{a.textContent='Download didn’t start';setTimeout(()=>a.textContent=was,3000)}};
+}</script></body></html>
